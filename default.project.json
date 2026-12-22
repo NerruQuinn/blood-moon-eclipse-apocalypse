@@ -1,0 +1,21 @@
+{
+  "name": "blood-moon-eclipse-apocalypse",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "BloodMoonSystem": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true,
+        "Modules": { "$path": "src/ReplicatedStorage/BloodMoonSystem/Modules" }
+      }
+    },
+    "ServerScriptService": {
+      "BloodMoonServer": { "$path": "src/ServerScriptService/BloodMoonServer.server.luau" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "BloodMoonClient": { "$path": "src/StarterPlayer/StarterPlayerScripts/BloodMoonClient.client.luau" }
+      }
+    }
+  }
+}
