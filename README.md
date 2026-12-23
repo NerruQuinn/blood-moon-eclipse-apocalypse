@@ -7,7 +7,7 @@
 ![Luau](https://img.shields.io/badge/Luau-00A2FF?style=flat-square)
 ![Roblox Studio](https://img.shields.io/badge/Roblox%20Studio-1F1F2E?style=flat-square)
 ![R6 and R15](https://img.shields.io/badge/rig-R6%20%7C%20R15-B00020?style=flat-square)
-[![MIT License](https://img.shields.io/badge/license-MIT-FF1838?style=flat-square)](LICENSE)
+[![NerruQuinn Free VFX License](https://img.shields.io/badge/license-Free%20VFX-FF1838?style=flat-square)](LICENSE)
 
 <img src="docs/demo.gif" alt="The full ability, from the rising moon to the aftermath" width="640">
 
@@ -141,4 +141,10 @@ been tested.
 
 ## License
 
-[MIT](LICENSE) © 2026 NerruQuinn
+© 2026 [NerruQuinn](https://github.com/NerruQuinn) · [Free VFX License 1.0](LICENSE)
+
+**English** — Use and edit this effect for free, including in paid games. No buying or selling it as a reusable asset, even in modified or bundled form. If you share it, do so for free, keep the license and copyright notice, link to NerruQuinn and mention any changes.
+
+**Indonesia** — Bebas dipakai dan diedit, termasuk buat game berbayar. Asetnya nggak boleh diperjualbelikan, termasuk versi editan atau bundel. Kalau mau dibagiin lagi, bagikan gratis, sertakan lisensi, hak cipta, dan link NerruQuinn, lalu jelaskan apa yang kamu ubah.
+
+Earlier MIT grants remain in effect. Hak yang sudah diberikan lewat MIT tetap berlaku.
